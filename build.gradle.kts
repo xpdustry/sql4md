@@ -27,7 +27,7 @@ val drivers =
         Triple("mariadb", "org.mariadb.jdbc.Driver", "org.mariadb.jdbc:mariadb-java-client:3.5.10"),
         Triple("mysql", "com.mysql.cj.jdbc.Driver", "com.mysql:mysql-connector-j:26.7.0"),
         Triple("postgresql", "org.postgresql.Driver", "org.postgresql:postgresql:42.7.13"),
-        Triple("postgresql-embedded", "org.postgresql.Driver", "io.zonky.test:embedded-postgres:2.2.2"),
+        Triple("postgresql-embedded", "org.postgresql.Driver", "io.zonky.test:embedded-postgres:2.2.3"),
     )
 
 val downloadSlf4md =
